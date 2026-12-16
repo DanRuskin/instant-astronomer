@@ -2071,7 +2071,7 @@ dependencies = [
 
 [[package]]
 name = "instant-astronomer-core"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "agg-gui",
  "flate2",
@@ -2085,7 +2085,7 @@ dependencies = [
 
 [[package]]
 name = "instant-astronomer-native"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "agg-gui",
  "agg-gui-shell",
@@ -2097,7 +2097,7 @@ dependencies = [
 
 [[package]]
 name = "instant-astronomer-wasm"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "agg-gui",
  "agg-gui-web-shell",

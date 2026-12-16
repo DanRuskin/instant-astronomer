@@ -4,7 +4,7 @@ members = ["instant-astronomer-core", "instant-astronomer-native", "instant-astr
 default-members = ["instant-astronomer-core", "instant-astronomer-native"]
 
 [workspace.package]
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 rust-version = "1.88"
 authors = ["Lars Brubaker <larsbrubaker@matterhackers.com>"]
